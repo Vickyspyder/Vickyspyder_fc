@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vickspyder FC</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #07111f;
+      color: white;
+    }
+
+    header {
+      background: #020812;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #168cff;
+    }
+
+    header img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+    }
+
+    h1 {
+      color: #168cff;
+      margin-top: 10px;
+      font-size: 32px;
+    }
+
+    .subtitle {
+      color: #aaa;
+      margin-top: 5px;
+    }
+
+    nav {
+      background: #0b1b2d;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #168cff;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 70px 20px;
+      background: linear-gradient(135deg, #06101e, #0a2948);
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: #ccc;
+      font-size: 18px;
+    }
+
+    .section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section h2 {
+      color: #168cff;
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 30px;
+    }
+
+    .about {
+      text-align: center;
+      line-height: 1.7;
+      color: #ddd;
+    }
+
+    .players {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .player {
+      background: #0d2035;
+      border: 1px solid #17466f;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .player img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #168cff;
+      margin-bottom: 15px;
+    }
+
+    .player h3 {
+      color: white;
+      margin-bottom: 8px;
+    }
+
+    .player p {
+      color: #aaa;
+      margin: 5px;
+    }
+
+    .stats {
+      margin-top: 12px;
+      color: #168cff !important;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #020812;
+      margin-top: 30px;
+      color: #888;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <img src="logo.png" alt="Vickspyder FC Logo">
+    <h1>VICKSPYDER FC</h1>
+    <p class="subtitle">EST. 2024 • Football Club</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#players">Players</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <h2>WELCOME TO VICKSPYDER FC 🕷️⚽</h2>
+    <p>Passion. Unity. Determination. Victory.</p>
+  </section>
+
+  <section class="section" id="about">
+    <h2>ABOUT THE CLUB</h2>
+
+    <div class="about">
+      <p>
+        Welcome to the official Vickspyder FC website.
+        We are a football club built on teamwork, passion
+        and the desire to become better every day.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="players">
+    <h2>OUR PLAYERS</h2>
+
+    <div class="players">
+
+      <div class="player">
+        <img src="player1.jpg" alt="Player 1">
+        <h3>Player Name</h3>
+        <p>Position</p>
+        <p class="stats">Stats: Coming Soon</p>
+      </div>
+
+      <div class="player">
+        <img src="player2.jpg" alt="Player 2">
+        <h3>Player Name</h3>
+        <p>Position</p>
+        <p class="stats">Stats: Coming Soon</p>
+      </div>
+
+      <div class="player">
+        <img src="player3.jpg" alt="Player 3">
+        <h3>Player Name</h3>
+        <p>Position</p>
+        <p class="stats">Stats: Coming Soon</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Vickspyder FC. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
